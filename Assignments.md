@@ -17,3 +17,19 @@
 🔗 **Direct Link:** [Watch on YouTube](https://www.youtube.com/watch?v=lYkbBzDo1V8)
 
 ---
+
+## 📌 Assignment 2: Industry Talk 1 — Insights & Poster Design
+
+### 🎙️ Session Overview
+* **Session:** Industry Talk 1
+* **Featured Speaker:** Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak (CEO, AR Mechatronics PLT)
+* **Deliverable:** Group Infographic / Academic Poster
+
+### 📝 Description & Contributions
+* **Industry Talk Review:** Watched and analyzed the interview session featuring Assoc. Prof. Dr. Hj. Mohamad Hafis Izran bin Ishak, gaining insights into his industry experience, leadership perspective at AR Mechatronics PLT, and advice for aspiring professionals.
+* **Collaborative Poster Creation:** Synthesized key takeaways and notable quotes from the speaker to collaboratively design a structured visual poster with group members.
+
+### 🖼️ Poster Showcase
+🔗 **[Click here to view the Industry Talk 1 Poster](./From_Developer_to_CEO_A4_Poster_v10.pptx.pdf)**
+
+---
