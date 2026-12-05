@@ -31,6 +31,18 @@
 
 ---
 
+# 📊 Information Systems, Methodologies & Data Analytics
+
+### 📅 Activity Overview
+* **Date:** November 25, 2026
+* **Topics:** Information Systems & System Development Methodologies, Databases & Data Analytics
+* **Activity:** Course Lecture & Concept Study
+
+### 📝 Learning Outcomes & Key Takeaways
+* **Information Systems & Methodologies:** Explored the core components of information systems and studied various system development methodologies used to plan, design, and implement software solutions effectively.
+* **Databases & Data Analytics:** Learned fundamental database management concepts alongside data analytics principles, focusing on how structured data is stored, processed, and analyzed to support data-driven decision-making.
+
+---
 [← Back to Main Portfolio](./README.md)
 
 
