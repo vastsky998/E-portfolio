@@ -12,7 +12,7 @@
 ### 🎥 Video Showcase
 > *Note: GitHub Markdown does not support direct `<iframe>` embedding. Click the thumbnail below to watch the full video on YouTube.*
 
-[![Watch the NALI 2026 Interview Video](https://img.youtube.com/vi/lYkbBzDo1V8/maxresdefault.jpg)](https://www.youtube.com/watch?v=lYkbBzDo1V8)
+[![Watch the NALI 2026 Interview Video](https://img.youtube.com/vi/lYkbBzDo1V8/hqdefault.jpg)](https://www.youtube.com/watch?v=lYkbBzDo1V8)(https://www.youtube.com/watch?v=lYkbBzDo1V8)
 
 🔗 **Direct Link:** [Watch on YouTube](https://www.youtube.com/watch?v=lYkbBzDo1V8)
 
