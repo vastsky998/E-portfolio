@@ -22,7 +22,7 @@
 * **Rapid Problem-Solving:** Applied the Design Thinking framework within the remaining class time to conceptualize a digital-based therapeutic and management approach tailored for people with Attention-Deficit/Hyperactivity Disorder (ADHD), culminating in a concise group report.
 
 ### 📄 Report Showcase
-🔗 **[Click here to view the ADHD Digital Solution Report (PDF)](./Design Thinking Project Draft.pdf)**
+🔗 **[Click here to view the ADHD Digital Solution Report (PDF)](./Design_Thinking_Project_Draft.pdf)**
 
 ---
 
