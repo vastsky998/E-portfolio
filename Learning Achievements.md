@@ -1,13 +1,18 @@
-## 2026.11.4
+# 🖥️ PC Disassembly and Assembly Course
 
-### PC Disassembly and Assembly Course ###
-**Learning Outcomes**
-- Identified some major components in the PC
-- Learned basic PC component disassembly and assembly methods
+### 📅 Activity Overview
+* **Date:** November 4, 2026
+* **Topic:** Computer Hardware & PC Architecture
+* **Activity:** Hands-on PC Disassembly and Assembly Workshop
 
-**Images**
-<img width="4032" height="1495" alt="image" src="https://github.com/vastsky998/E-portfolio/blob/main/Image000.jpeg" />
+### 📝 Learning Outcomes & Activities
+* **Component Identification:** Identified major internal hardware components within a desktop PC system.
+* **Hands-on Assembly:** Learned and practiced proper techniques for safely disassembling and reassembling PC components.
 
+### 🖼️ Activity Showcase
+<img width="4032" height="1495" alt="PC Disassembly and Assembly" src="https://github.com/vastsky998/E-portfolio/blob/main/Image000.jpeg?raw=true" />
+
+---
 
 # 💡 Design Thinking Project: Digital Solution for ADHD
 
